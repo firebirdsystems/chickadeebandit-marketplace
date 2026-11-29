@@ -167,7 +167,8 @@
   },
   "required_capabilities": ["image_cutout"],
   "file_acls": {
-    "read": "rows"
+    "read": "rows",
+    "browser_cache": true
   },
   "file_columns": {
     "listing_photos": { "columns": ["file_id", "thumb_file_id", "cutout_file_id", "cutout_thumb_file_id"] }
